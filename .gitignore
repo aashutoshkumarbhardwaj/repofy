@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+.env.*
+.DS_Store
+node_modules
+.env
+.DS_Store
+
+# build artifacts
+dist
+*.tgz
+
+# logs
+npm-debug.log*
+.cursor

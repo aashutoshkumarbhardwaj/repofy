@@ -1,0 +1,39 @@
+{
+  "name": "repofy",
+  "version": "0.1.2",
+  "description": "CLI that analyzes a repository and outputs a structured Markdown explanation.",
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "repository",
+    "analysis",
+    "documentation",
+    "markdown",
+    "json"
+  ],
+  "bin": {
+    "repofy": "bin/repofy.js"
+  },
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "files": [
+    "bin/",
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "smoke": "node bin/smoke-test.js",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "npm run build && node bin/cli-edge-test.js",
+    "prepublishOnly": "npm run build && npm run smoke"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
